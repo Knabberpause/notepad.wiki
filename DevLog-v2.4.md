@@ -8,4 +8,4 @@ Tried to make an error log, but didn't work, and wouldn't have made much of a di
 
 Thinking about making a settings window, to change certain aspects of the app. That might be a Version 3 type update.
 EDIT:
-Decided to start trying to add a settings window, if it works.
+Decided to start trying to add a settings window, if it works. (commit ref- V2.4)
