@@ -1,0 +1,8 @@
+DevLog 9.7.22
+Notepad
+
+Working on v2.4
+So far added a new save notebook cascade to the menu, created an about messagebox, with all the error handling cases.
+Tried to make an error log, but didn't work, and wouldn't have made much of a difference to the app.
+
+Thinking about making a settings window, to change certain aspects of the app. That might be a Version 3 type update
