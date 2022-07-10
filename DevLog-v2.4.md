@@ -11,3 +11,6 @@ EDIT:
 Decided to start trying to add a settings window, if it works. (commit ref- V2.4)
 
 Settings window coming along, starting to add font changing function(commit ref- v2.4/settings/1)
+
+10/7/22:
+Adding font selection for the pads into a settings window, but struggling to find the right way to select a font. (commit v2.4/settings/3 or 2)
