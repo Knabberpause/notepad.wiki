@@ -14,3 +14,7 @@ Settings window coming along, starting to add font changing function(commit ref-
 
 10/7/22:
 Adding font selection for the pads into a settings window, but struggling to find the right way to select a font. (commit v2.4/settings/3 or 2)
+
+12/7/22:
+found a reallly inefficient, but working way to change fonts reliably, and also addded a colour change.
+it is finished, I committed the last two files/changes.
