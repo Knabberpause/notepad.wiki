@@ -1,7 +1,6 @@
+# VERSION CATEGORISATION RULES
 Every version of Notepad is in 2-3 digit numbers.
-For exaple:
-## V2.4.1
-## Numbers:
+For example: V2.4.1
 ### 2
 The first digit is the major version.
 Major versions are only to be listed if there is a considerable UI/UX update, or a major code/app redesign
